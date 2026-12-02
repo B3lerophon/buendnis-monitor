@@ -1,5 +1,5 @@
 {
-  "generiert_am": "2026-11-30T17:51:34.319949+00:00",
+  "generiert_am": "2026-12-02T00:45:08.629636+00:00",
   "min_datum_filter": "2025-01-01",
   "lookback_tage": 120,
   "zusagen": [
@@ -28,6 +28,14 @@
           "titel": "nato agrees new strategic concept strengthened deterrence and defence more support for ukraine invites for finland and sweden",
           "url": "https://www.nato.int/fr/news-and-events/articles/news/2022/06/29/nato-agrees-new-strategic-concept-strengthened-deterrence-and-defence-more-support-for-ukraine-invites-for-finland-and-sweden",
           "quelle_id": "nato_newsroom",
+          "richtung": "verstaerkt"
+        },
+        {
+          "datum": "2026-11-23",
+          "datum_ist_naeherung": false,
+          "titel": "Rede von Außenminister Wadephul anlässlich der Eröffnung der Plenarsitzung der Parlamentarischen Versammlung der NATO",
+          "url": "https://www.auswaertiges-amt.de/de/newsroom/2812196-2812196",
+          "quelle_id": "auswaertiges_amt_presse",
           "richtung": "verstaerkt"
         },
         {
@@ -85,14 +93,6 @@
           "url": "https://www.nato.int/en/news-and-events/articles/news/2019/11/29/nato-secretary-general-announces-increased-defence-spending-by-allies",
           "quelle_id": "nato_newsroom",
           "richtung": "verstaerkt"
-        },
-        {
-          "datum": "2026-10-15",
-          "datum_ist_naeherung": false,
-          "titel": "nato secretary general announces increased defence spending by allies",
-          "url": "https://www.nato.int/fr/news-and-events/articles/news/2019/11/29/nato-secretary-general-announces-increased-defence-spending-by-allies",
-          "quelle_id": "nato_newsroom",
-          "richtung": "verstaerkt"
         }
       ],
       "medienberichte": []
@@ -103,11 +103,27 @@
       "ebene": "NATO",
       "beschreibung": "Neues Ausgabenziel von 3,5% (Kernverteidigung) plus 1,5% (breitere Sicherheitsausgaben), beschlossen auf dem NATO-Gipfel Den Haag 2025, Zielhorizont 2035.",
       "ampel": "gelb",
-      "begruendung": "Neuester relevanter Fund vom 2026-11-30: keine klare Richtung erkennbar. Bezug erkannt an: NATO Secretary General",
-      "letzte_aenderung_datum": "2026-11-30",
-      "quelle_url": "https://www.nato.int/en/news-and-events/articles/news/2022/06/28/nato-secretary-general-says-that-climate-change-matters-for-nato",
+      "begruendung": "Neuester relevanter Fund vom 2026-12-01: keine klare Richtung erkennbar. Bezug erkannt an: NATO Secretary General",
+      "letzte_aenderung_datum": "2026-12-01",
+      "quelle_url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers",
       "aenderung": "keine klare Richtung erkennbar",
       "historie": [
+        {
+          "datum": "2026-12-01",
+          "datum_ist_naeherung": false,
+          "titel": "nato secretary general previews meeting of allied foreign ministers",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers",
+          "quelle_id": "nato_newsroom",
+          "richtung": "unklar"
+        },
+        {
+          "datum": "2026-12-01",
+          "datum_ist_naeherung": false,
+          "titel": "nato secretary general previews meeting of allied foreign ministers",
+          "url": "https://www.nato.int/fr/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers",
+          "quelle_id": "nato_newsroom",
+          "richtung": "unklar"
+        },
         {
           "datum": "2026-11-30",
           "datum_ist_naeherung": false,
@@ -171,33 +187,9 @@
           "url": "https://www.nato.int/fr/news-and-events/articles/news/2022/06/29/secretary-general-welcomes-us-president-to-nato-summit",
           "quelle_id": "nato_newsroom",
           "richtung": "unklar"
-        },
-        {
-          "datum": "2026-11-19",
-          "datum_ist_naeherung": false,
-          "titel": "nato secretary general commends croatias contributions to nato and support for ukraine",
-          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/01/12/nato-secretary-general-commends-croatias-contributions-to-nato-and-support-for-ukraine",
-          "quelle_id": "nato_newsroom",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-11-19",
-          "datum_ist_naeherung": false,
-          "titel": "nato secretary general attends meeting of the coalition of the willing in berlin",
-          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/11/19/nato-secretary-general-attends-meeting-of-the-coalition-of-the-willing-in-berlin",
-          "quelle_id": "nato_newsroom",
-          "richtung": "unklar"
         }
       ],
-      "medienberichte": [
-        {
-          "datum": "2026-11-30",
-          "datum_ist_naeherung": false,
-          "titel": "Anti-Drogen-Krieg auf den Philippinen: Duterte steht vor seinen Richtern – und plädiert auf unschuldig",
-          "url": "https://www.sueddeutsche.de/politik/internationaler-strafgerichtshof-duterte-den-haag-philippinen-prozess-li.3587347",
-          "quelle_id": "sueddeutsche_politik"
-        }
-      ]
+      "medienberichte": []
     },
     {
       "id": "sondervermoegen_bundeswehr",
@@ -293,11 +285,11 @@
       ],
       "medienberichte": [
         {
-          "datum": "2026-11-30",
+          "datum": "2026-12-01",
           "datum_ist_naeherung": false,
-          "titel": "Podcast „Auf den Punkt“: Spaniens Mitte ist gespalten – und die Ultrarechten profitieren",
-          "url": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-spanien-pedro-sanchez-li.3588290",
-          "quelle_id": "sueddeutsche_politik"
+          "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
+          "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
+          "quelle_id": "tagesschau_ausland"
         },
         {
           "datum": "2026-11-26",
@@ -320,12 +312,20 @@
       "name": "Rüstungslieferungen an die Ukraine",
       "ebene": "Bund",
       "beschreibung": "Zusagen der Bundesregierung zu Waffen-/Munitionslieferungen an die Ukraine, Abgleich Ankündigung vs. tatsächliche Lieferung.",
-      "ampel": "gelb",
-      "begruendung": "Neuester relevanter Fund vom 2026-11-19: keine klare Richtung erkennbar. Bezug erkannt an: Contact Group",
-      "letzte_aenderung_datum": "2026-11-19",
-      "quelle_url": "https://www.nato.int/en/news-and-events/articles/news/2025/07/21/nato-secretary-general-highlights-new-opportunity-for-support-at-ukraine-defence-contact-group-meeting",
-      "aenderung": "keine klare Richtung erkennbar",
+      "ampel": "gruen",
+      "begruendung": "Neuester relevanter Fund vom 2026-11-23: verstärkt / bestätigt. Bezug erkannt an: Friedensverhandlungen, Militärhilfe, Sicherheitsgarantien; bestätigende Formulierungen: aufgestockt, ausgeweitet, zugesagt, zusätzlich",
+      "letzte_aenderung_datum": "2026-11-23",
+      "quelle_url": "https://www.auswaertiges-amt.de/de/newsroom/2812196-2812196",
+      "aenderung": "verstärkt / bestätigt",
       "historie": [
+        {
+          "datum": "2026-11-23",
+          "datum_ist_naeherung": false,
+          "titel": "Rede von Außenminister Wadephul anlässlich der Eröffnung der Plenarsitzung der Parlamentarischen Versammlung der NATO",
+          "url": "https://www.auswaertiges-amt.de/de/newsroom/2812196-2812196",
+          "quelle_id": "auswaertiges_amt_presse",
+          "richtung": "verstaerkt"
+        },
         {
           "datum": "2026-11-19",
           "datum_ist_naeherung": false,
@@ -397,23 +397,15 @@
           "url": "https://www.nato.int/en/news-and-events/articles/news/2023/07/12/secretary-general-welcomes-president-zelenskyy-to-the-nato-summit-ahead-of-inaugural-nato-ukraine-council",
           "quelle_id": "nato_newsroom",
           "richtung": "unklar"
-        },
-        {
-          "datum": "2026-09-28",
-          "datum_ist_naeherung": false,
-          "titel": "nato leaders president zelenskyy meet for first nato ukraine council",
-          "url": "https://www.nato.int/fr/news-and-events/articles/news/2023/07/12/nato-leaders-president-zelenskyy-meet-for-first-nato-ukraine-council",
-          "quelle_id": "nato_newsroom",
-          "richtung": "unklar"
         }
       ],
       "medienberichte": [
         {
-          "datum": "2026-11-25",
+          "datum": "2026-12-01",
           "datum_ist_naeherung": false,
-          "titel": "Ukraine-Hilfe polarisiert die Generaldebatte im Bundestag",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-generaldebatte-ukraine-hilfe-100.html",
-          "quelle_id": "tagesschau_innenpolitik"
+          "titel": "Russischer Angriff auf die Ukraine: Russland beschädigt wichtige Dnipro-Brücke bei Tscherkassy",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/russland-angriff-ukraine-raketen-drohnen-bruecke-dnipro-kyjiw",
+          "quelle_id": "zeit_politik"
         }
       ]
     },
@@ -570,12 +562,20 @@
       "name": "Moderne Kriegsführung (Drohnen, Cyber, hybride Bedrohungen)",
       "ebene": "NATO",
       "beschreibung": "Anpassung von NATO und Deutschland an neue Kriegsführungsformen: Drohnenkrieg, gemeinsame Luft-/Raketenabwehr (u.a. European Sky Shield Initiative), Cyber- und hybride Bedrohungen, autonome/KI-gestützte Waffensysteme. Betrifft sowohl NATO-weite Programme/Übungen als auch die konkrete Unterstützung der Ukraine in diesen Bereichen.",
-      "ampel": "gruen",
-      "begruendung": "Neuester relevanter Fund vom 2026-11-11: verstärkt / bestätigt. Bezug erkannt an: Sabotage, sabotage; bestätigende Formulierungen: Fortschritt, verstärkt, vorangetrieben",
-      "letzte_aenderung_datum": "2026-11-11",
-      "quelle_url": "https://www.auswaertiges-amt.de/de/newsroom/2810398-2810398",
-      "aenderung": "verstärkt / bestätigt",
+      "ampel": "gelb",
+      "begruendung": "Neuester relevanter Fund vom 2026-11-23: keine klare Richtung erkennbar. Bezug erkannt an: Cyberangriff, Kampfjets, Luftverteidigung, Sabotage, sabotage",
+      "letzte_aenderung_datum": "2026-11-23",
+      "quelle_url": "https://www.auswaertiges-amt.de/de/newsroom/2812196-2812196",
+      "aenderung": "keine klare Richtung erkennbar",
       "historie": [
+        {
+          "datum": "2026-11-23",
+          "datum_ist_naeherung": false,
+          "titel": "Rede von Außenminister Wadephul anlässlich der Eröffnung der Plenarsitzung der Parlamentarischen Versammlung der NATO",
+          "url": "https://www.auswaertiges-amt.de/de/newsroom/2812196-2812196",
+          "quelle_id": "auswaertiges_amt_presse",
+          "richtung": "unklar"
+        },
         {
           "datum": "2026-11-11",
           "datum_ist_naeherung": false,
@@ -585,15 +585,7 @@
           "richtung": "verstaerkt"
         }
       ],
-      "medienberichte": [
-        {
-          "datum": "2026-11-24",
-          "datum_ist_naeherung": false,
-          "titel": "Südkorea meldet russische Militärflugzeuge vor seiner Küste",
-          "url": "https://www.tagesschau.de/ausland/asien/suedkorea-russland-100.html",
-          "quelle_id": "tagesschau_ausland"
-        }
-      ]
+      "medienberichte": []
     }
   ],
   "osint": [
@@ -654,13 +646,6 @@
           "titel": "Why Rasputitsa Shapes Operational and Strategic Considerations in Ukraine",
           "url": "https://www.rusi.org/explore-our-research/publications/commentary/why-rasputitsa-shapes-operational-and-strategic-considerations-ukraine",
           "quelle_id": "rusi_commentary"
-        },
-        {
-          "datum": "2026-09-16",
-          "datum_ist_naeherung": false,
-          "titel": "“A Recurring Pattern”: Civilians Paying the Price in Mali’s Drone Campaign",
-          "url": "https://www.bellingcat.com/news/2026/09/16/drone-strike-civilians-killed-aes-sahel-mali-russia-africa-corps-guilt-by-location-jeune-afrique/",
-          "quelle_id": "bellingcat"
         }
       ]
     },
@@ -710,6 +695,13 @@
       "name": "China",
       "eintraege": [
         {
+          "datum": "2026-12-01",
+          "datum_ist_naeherung": false,
+          "titel": "Taiwan’s Local Election is Bad News for Beijing",
+          "url": "https://www.rusi.org/explore-our-research/publications/commentary/taiwans-local-election-bad-news-beijing",
+          "quelle_id": "rusi_commentary"
+        },
+        {
           "datum": "2026-11-19",
           "datum_ist_naeherung": false,
           "titel": "Can Japan's ‘007’ Act as a Tailwind for Its New Intelligence Agency?",
@@ -735,6 +727,13 @@
       "id": "sonstige_global",
       "name": "Sonstige / global",
       "eintraege": [
+        {
+          "datum": "2026-12-01",
+          "datum_ist_naeherung": false,
+          "titel": "The December Daily: Test Yourself With Our Geolocation Challenge",
+          "url": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
+          "quelle_id": "bellingcat"
+        },
         {
           "datum": "2026-11-30",
           "datum_ist_naeherung": false,
@@ -796,13 +795,6 @@
           "datum_ist_naeherung": false,
           "titel": "Who Polices the Blockchain? The Binance Heist and the New Gatekeepers",
           "url": "https://www.rusi.org/explore-our-research/publications/commentary/who-polices-blockchain-binance-heist-and-new-gatekeepers",
-          "quelle_id": "rusi_commentary"
-        },
-        {
-          "datum": "2026-11-03",
-          "datum_ist_naeherung": false,
-          "titel": "Spain's Defence Industry at the Ballot Box",
-          "url": "https://www.rusi.org/explore-our-research/publications/commentary/spains-defence-industry-ballot-box",
           "quelle_id": "rusi_commentary"
         },
         {
