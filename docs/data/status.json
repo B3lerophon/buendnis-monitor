@@ -1,5 +1,5 @@
 {
-  "generiert_am": "2026-12-02T00:45:08.629636+00:00",
+  "generiert_am": "2026-12-03T05:56:16.108925+00:00",
   "min_datum_filter": "2025-01-01",
   "lookback_tage": 120,
   "zusagen": [
@@ -8,12 +8,20 @@
       "name": "NATO 2%-Ziel (Verteidigungsausgaben)",
       "ebene": "NATO",
       "beschreibung": "Zusage der NATO-Mitgliedstaaten, mindestens 2% des BIP für Verteidigung auszugeben (Wales-Gipfel 2014, seither wiederholt bekräftigt).",
-      "ampel": "gruen",
-      "begruendung": "Neuester relevanter Fund vom 2026-11-25: verstärkt / bestätigt. Bezug erkannt an: deterrence; bestätigende Formulierungen: strengthened",
-      "letzte_aenderung_datum": "2026-11-25",
-      "quelle_url": "https://www.nato.int/en/news-and-events/articles/news/2022/06/29/nato-agrees-new-strategic-concept-strengthened-deterrence-and-defence-more-support-for-ukraine-invites-for-finland-and-sweden",
-      "aenderung": "verstärkt / bestätigt",
+      "ampel": "gelb",
+      "begruendung": "Neuester relevanter Fund vom 2026-12-02: keine klare Richtung erkennbar. Bezug erkannt an: Verteidigungsausgaben",
+      "letzte_aenderung_datum": "2026-12-02",
+      "quelle_url": "https://www.auswaertiges-amt.de/de/newsroom/2813904-2813904",
+      "aenderung": "keine klare Richtung erkennbar",
       "historie": [
+        {
+          "datum": "2026-12-02",
+          "datum_ist_naeherung": false,
+          "titel": "Außenminister Wadephul vor seiner Abreise nach Brüssel zum NATO-Außenministertreffen und nach Lugano zum OSZE-Ministerrat",
+          "url": "https://www.auswaertiges-amt.de/de/newsroom/2813904-2813904",
+          "quelle_id": "auswaertiges_amt_presse",
+          "richtung": "unklar"
+        },
         {
           "datum": "2026-11-25",
           "datum_ist_naeherung": false,
@@ -71,14 +79,6 @@
           "richtung": "unklar"
         },
         {
-          "datum": "2026-11-11",
-          "datum_ist_naeherung": false,
-          "titel": "Gemeinsame Erklärung im Anschluss an das Treffen der Außenministerinnen und ‑minister der G7 am 9. und 10. November 2026 in Paris",
-          "url": "https://www.auswaertiges-amt.de/de/newsroom/2810398-2810398",
-          "quelle_id": "auswaertiges_amt_presse",
-          "richtung": "unklar"
-        },
-        {
           "datum": "2026-11-10",
           "datum_ist_naeherung": false,
           "titel": "nato discusses deep precision strike capabilities for deterrence and defence",
@@ -102,12 +102,20 @@
       "name": "NATO 3,5%-Ziel (Gipfel Den Haag 2025)",
       "ebene": "NATO",
       "beschreibung": "Neues Ausgabenziel von 3,5% (Kernverteidigung) plus 1,5% (breitere Sicherheitsausgaben), beschlossen auf dem NATO-Gipfel Den Haag 2025, Zielhorizont 2035.",
-      "ampel": "gelb",
-      "begruendung": "Neuester relevanter Fund vom 2026-12-01: keine klare Richtung erkennbar. Bezug erkannt an: NATO Secretary General",
-      "letzte_aenderung_datum": "2026-12-01",
-      "quelle_url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers",
-      "aenderung": "keine klare Richtung erkennbar",
+      "ampel": "gruen",
+      "begruendung": "Neuester relevanter Fund vom 2026-12-02: verstärkt / bestätigt. Bezug erkannt an: Den Haag; bestätigende Formulierungen: beschlossen",
+      "letzte_aenderung_datum": "2026-12-02",
+      "quelle_url": "https://www.auswaertiges-amt.de/de/newsroom/2813904-2813904",
+      "aenderung": "verstärkt / bestätigt",
       "historie": [
+        {
+          "datum": "2026-12-02",
+          "datum_ist_naeherung": false,
+          "titel": "Außenminister Wadephul vor seiner Abreise nach Brüssel zum NATO-Außenministertreffen und nach Lugano zum OSZE-Ministerrat",
+          "url": "https://www.auswaertiges-amt.de/de/newsroom/2813904-2813904",
+          "quelle_id": "auswaertiges_amt_presse",
+          "richtung": "verstaerkt"
+        },
         {
           "datum": "2026-12-01",
           "datum_ist_naeherung": false,
@@ -177,14 +185,6 @@
           "datum_ist_naeherung": false,
           "titel": "nato leaders meet with key partners to address global challenges indo pacific partners participate in a nato summit for the first time",
           "url": "https://www.nato.int/fr/news-and-events/articles/news/2022/06/29/nato-leaders-meet-with-key-partners-to-address-global-challenges-indo-pacific-partners-participate-in-a-nato-summit-for-the-first-time",
-          "quelle_id": "nato_newsroom",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-11-25",
-          "datum_ist_naeherung": false,
-          "titel": "secretary general welcomes us president to nato summit",
-          "url": "https://www.nato.int/fr/news-and-events/articles/news/2022/06/29/secretary-general-welcomes-us-president-to-nato-summit",
           "quelle_id": "nato_newsroom",
           "richtung": "unklar"
         }
@@ -285,24 +285,17 @@
       ],
       "medienberichte": [
         {
+          "datum": "2026-12-02",
+          "datum_ist_naeherung": false,
+          "titel": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
+          "quelle_id": "tagesschau_ausland"
+        },
+        {
           "datum": "2026-12-01",
           "datum_ist_naeherung": false,
           "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
           "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
-          "quelle_id": "tagesschau_ausland"
-        },
-        {
-          "datum": "2026-11-26",
-          "datum_ist_naeherung": false,
-          "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
-          "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
-          "quelle_id": "tagesschau_ausland"
-        },
-        {
-          "datum": "2026-11-24",
-          "datum_ist_naeherung": false,
-          "titel": "Deutschland baut künftig ukrainische Drohnen",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-pistorius-104.html",
           "quelle_id": "tagesschau_ausland"
         }
       ]
@@ -401,10 +394,17 @@
       ],
       "medienberichte": [
         {
-          "datum": "2026-12-01",
+          "datum": "2026-12-03",
           "datum_ist_naeherung": false,
-          "titel": "Russischer Angriff auf die Ukraine: Russland beschädigt wichtige Dnipro-Brücke bei Tscherkassy",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/russland-angriff-ukraine-raketen-drohnen-bruecke-dnipro-kyjiw",
+          "titel": "Der US-Überblick am Morgen: Trump genehmigt Militärhilfen für Syrien, Gericht erlaubt Hinrichtung",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/us-ueberblick-militaerhilfe-syrien-hinrichtung",
+          "quelle_id": "zeit_politik"
+        },
+        {
+          "datum": "2026-12-03",
+          "datum_ist_naeherung": false,
+          "titel": "Krieg gegen die Ukraine: Drohne trifft Nationaloper in Kyjiw und tötet ein Orchestermitglied",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
           "quelle_id": "zeit_politik"
         }
       ]
@@ -575,17 +575,17 @@
           "url": "https://www.auswaertiges-amt.de/de/newsroom/2812196-2812196",
           "quelle_id": "auswaertiges_amt_presse",
           "richtung": "unklar"
-        },
-        {
-          "datum": "2026-11-11",
-          "datum_ist_naeherung": false,
-          "titel": "Gemeinsame Erklärung im Anschluss an das Treffen der Außenministerinnen und ‑minister der G7 am 9. und 10. November 2026 in Paris",
-          "url": "https://www.auswaertiges-amt.de/de/newsroom/2810398-2810398",
-          "quelle_id": "auswaertiges_amt_presse",
-          "richtung": "verstaerkt"
         }
       ],
-      "medienberichte": []
+      "medienberichte": [
+        {
+          "datum": "2026-12-03",
+          "datum_ist_naeherung": false,
+          "titel": "Krieg gegen die Ukraine: Drohne trifft Nationaloper in Kyjiw und tötet ein Orchestermitglied",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+          "quelle_id": "zeit_politik"
+        }
+      ]
     }
   ],
   "osint": [
@@ -653,6 +653,13 @@
       "id": "naher_mittlerer_osten",
       "name": "Naher- und Mittlerer Osten",
       "eintraege": [
+        {
+          "datum": "2026-12-02",
+          "datum_ist_naeherung": false,
+          "titel": "Iraq Moves to Displace Iranian Crude in the Chinese Market",
+          "url": "https://www.rusi.org/explore-our-research/publications/commentary/iraq-moves-displace-iranian-crude-chinese-market",
+          "quelle_id": "rusi_commentary"
+        },
         {
           "datum": "2026-11-12",
           "datum_ist_naeherung": false,
@@ -728,6 +735,13 @@
       "name": "Sonstige / global",
       "eintraege": [
         {
+          "datum": "2026-12-02",
+          "datum_ist_naeherung": false,
+          "titel": "AI is Becoming a Fraud Intermediary. Are Payment Rules Ready?",
+          "url": "https://www.rusi.org/explore-our-research/publications/commentary/ai-becoming-fraud-intermediary-are-payment-rules-ready",
+          "quelle_id": "rusi_commentary"
+        },
+        {
           "datum": "2026-12-01",
           "datum_ist_naeherung": false,
           "titel": "The December Daily: Test Yourself With Our Geolocation Challenge",
@@ -781,20 +795,6 @@
           "datum_ist_naeherung": false,
           "titel": "CBRN Supply Chains: The Strategic Enablers Missing from Resilience",
           "url": "https://www.rusi.org/explore-our-research/publications/commentary/cbrn-supply-chains-strategic-enablers-missing-resilience",
-          "quelle_id": "rusi_commentary"
-        },
-        {
-          "datum": "2026-11-05",
-          "datum_ist_naeherung": false,
-          "titel": "Europe’s Defence Coalitions Need Someone to Own the Outcome",
-          "url": "https://www.rusi.org/explore-our-research/publications/commentary/europes-defence-coalitions-need-someone-own-outcome",
-          "quelle_id": "rusi_commentary"
-        },
-        {
-          "datum": "2026-11-04",
-          "datum_ist_naeherung": false,
-          "titel": "Who Polices the Blockchain? The Binance Heist and the New Gatekeepers",
-          "url": "https://www.rusi.org/explore-our-research/publications/commentary/who-polices-blockchain-binance-heist-and-new-gatekeepers",
           "quelle_id": "rusi_commentary"
         },
         {
