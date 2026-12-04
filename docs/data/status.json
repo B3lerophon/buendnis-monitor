@@ -1,5 +1,5 @@
 {
-  "generiert_am": "2026-12-03T05:56:16.108925+00:00",
+  "generiert_am": "2026-12-04T06:36:25.133365+00:00",
   "min_datum_filter": "2025-01-01",
   "lookback_tage": 120,
   "zusagen": [
@@ -71,14 +71,6 @@
           "richtung": "unklar"
         },
         {
-          "datum": "2026-11-12",
-          "datum_ist_naeherung": false,
-          "titel": "Key Note von Staatssekretär Dr. Géza Andreas von Geyr beim „NATO Talk“ der Deutsch-Atlantischen Gesellschaft in Berlin",
-          "url": "https://www.auswaertiges-amt.de/de/newsroom/2810690-2810690",
-          "quelle_id": "auswaertiges_amt_presse",
-          "richtung": "unklar"
-        },
-        {
           "datum": "2026-11-10",
           "datum_ist_naeherung": false,
           "titel": "nato discusses deep precision strike capabilities for deterrence and defence",
@@ -93,6 +85,14 @@
           "url": "https://www.nato.int/en/news-and-events/articles/news/2019/11/29/nato-secretary-general-announces-increased-defence-spending-by-allies",
           "quelle_id": "nato_newsroom",
           "richtung": "verstaerkt"
+        },
+        {
+          "datum": "2026-10-15",
+          "datum_ist_naeherung": false,
+          "titel": "nato secretary general announces increased defence spending by allies",
+          "url": "https://www.nato.int/fr/news-and-events/articles/news/2019/11/29/nato-secretary-general-announces-increased-defence-spending-by-allies",
+          "quelle_id": "nato_newsroom",
+          "richtung": "verstaerkt"
         }
       ],
       "medienberichte": []
@@ -102,12 +102,20 @@
       "name": "NATO 3,5%-Ziel (Gipfel Den Haag 2025)",
       "ebene": "NATO",
       "beschreibung": "Neues Ausgabenziel von 3,5% (Kernverteidigung) plus 1,5% (breitere Sicherheitsausgaben), beschlossen auf dem NATO-Gipfel Den Haag 2025, Zielhorizont 2035.",
-      "ampel": "gruen",
-      "begruendung": "Neuester relevanter Fund vom 2026-12-02: verstärkt / bestätigt. Bezug erkannt an: Den Haag; bestätigende Formulierungen: beschlossen",
-      "letzte_aenderung_datum": "2026-12-02",
-      "quelle_url": "https://www.auswaertiges-amt.de/de/newsroom/2813904-2813904",
-      "aenderung": "verstärkt / bestätigt",
+      "ampel": "gelb",
+      "begruendung": "Neuester relevanter Fund vom 2026-12-03: keine klare Richtung erkennbar. Bezug erkannt an: NATO Secretary General",
+      "letzte_aenderung_datum": "2026-12-03",
+      "quelle_url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers",
+      "aenderung": "keine klare Richtung erkennbar",
       "historie": [
+        {
+          "datum": "2026-12-03",
+          "datum_ist_naeherung": false,
+          "titel": "nato secretary general previews meeting of allied foreign ministers",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers",
+          "quelle_id": "nato_newsroom",
+          "richtung": "unklar"
+        },
         {
           "datum": "2026-12-02",
           "datum_ist_naeherung": false,
@@ -115,14 +123,6 @@
           "url": "https://www.auswaertiges-amt.de/de/newsroom/2813904-2813904",
           "quelle_id": "auswaertiges_amt_presse",
           "richtung": "verstaerkt"
-        },
-        {
-          "datum": "2026-12-01",
-          "datum_ist_naeherung": false,
-          "titel": "nato secretary general previews meeting of allied foreign ministers",
-          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers",
-          "quelle_id": "nato_newsroom",
-          "richtung": "unklar"
         },
         {
           "datum": "2026-12-01",
@@ -243,14 +243,6 @@
           "richtung": "unklar"
         },
         {
-          "datum": "2026-11-12",
-          "datum_ist_naeherung": false,
-          "titel": "Key Note von Staatssekretär Dr. Géza Andreas von Geyr beim „NATO Talk“ der Deutsch-Atlantischen Gesellschaft in Berlin",
-          "url": "https://www.auswaertiges-amt.de/de/newsroom/2810690-2810690",
-          "quelle_id": "auswaertiges_amt_presse",
-          "richtung": "schwaecht_ab"
-        },
-        {
           "datum": "2026-11-05",
           "datum_ist_naeherung": false,
           "titel": "nato accelerates procurement for counter drone technologies",
@@ -273,17 +265,16 @@
           "url": "https://www.nato.int/fr/news-and-events/articles/news/2026/06/17/nato-secretary-general-and-the-prime-minister-of-croatia-discuss-alliance-readiness-and-regional-security",
           "quelle_id": "nato_newsroom",
           "richtung": "unklar"
-        },
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "verteidigungsministerium und wisag vereinbaren eine personalkooperation 18484",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/verteidigungsministerium-und-wisag-vereinbaren-eine-personalkooperation-18484",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
         }
       ],
       "medienberichte": [
+        {
+          "datum": "2026-12-03",
+          "datum_ist_naeherung": false,
+          "titel": "Krieg in der Ukraine: Deutschland liefert Ukraine weitere Flugabwehrraketen",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-flugabwehr-iris-li.3585810",
+          "quelle_id": "sueddeutsche_politik"
+        },
         {
           "datum": "2026-12-02",
           "datum_ist_naeherung": false,
@@ -305,12 +296,20 @@
       "name": "Rüstungslieferungen an die Ukraine",
       "ebene": "Bund",
       "beschreibung": "Zusagen der Bundesregierung zu Waffen-/Munitionslieferungen an die Ukraine, Abgleich Ankündigung vs. tatsächliche Lieferung.",
-      "ampel": "gruen",
-      "begruendung": "Neuester relevanter Fund vom 2026-11-23: verstärkt / bestätigt. Bezug erkannt an: Friedensverhandlungen, Militärhilfe, Sicherheitsgarantien; bestätigende Formulierungen: aufgestockt, ausgeweitet, zugesagt, zusätzlich",
-      "letzte_aenderung_datum": "2026-11-23",
-      "quelle_url": "https://www.auswaertiges-amt.de/de/newsroom/2812196-2812196",
-      "aenderung": "verstärkt / bestätigt",
+      "ampel": "gelb",
+      "begruendung": "Neuester relevanter Fund vom 2026-12-03: keine klare Richtung erkennbar. Bezug erkannt an: Waffenstillstand",
+      "letzte_aenderung_datum": "2026-12-03",
+      "quelle_url": "https://www.auswaertiges-amt.de/de/newsroom/2814078-2814078",
+      "aenderung": "keine klare Richtung erkennbar",
       "historie": [
+        {
+          "datum": "2026-12-03",
+          "datum_ist_naeherung": false,
+          "titel": "Nationales Statement von Außenminister Wadephul im Plenum des OSZE-Ministerrats",
+          "url": "https://www.auswaertiges-amt.de/de/newsroom/2814078-2814078",
+          "quelle_id": "auswaertiges_amt_presse",
+          "richtung": "unklar"
+        },
         {
           "datum": "2026-11-23",
           "datum_ist_naeherung": false,
@@ -360,14 +359,6 @@
           "richtung": "verstaerkt"
         },
         {
-          "datum": "2026-11-12",
-          "datum_ist_naeherung": false,
-          "titel": "Key Note von Staatssekretär Dr. Géza Andreas von Geyr beim „NATO Talk“ der Deutsch-Atlantischen Gesellschaft in Berlin",
-          "url": "https://www.auswaertiges-amt.de/de/newsroom/2810690-2810690",
-          "quelle_id": "auswaertiges_amt_presse",
-          "richtung": "verstaerkt"
-        },
-        {
           "datum": "2026-09-29",
           "datum_ist_naeherung": false,
           "titel": "nato hosts international contact group on civilian harm mitigation and response",
@@ -394,16 +385,9 @@
       ],
       "medienberichte": [
         {
-          "datum": "2026-12-03",
+          "datum": "2026-12-04",
           "datum_ist_naeherung": false,
-          "titel": "Der US-Überblick am Morgen: Trump genehmigt Militärhilfen für Syrien, Gericht erlaubt Hinrichtung",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/us-ueberblick-militaerhilfe-syrien-hinrichtung",
-          "quelle_id": "zeit_politik"
-        },
-        {
-          "datum": "2026-12-03",
-          "datum_ist_naeherung": false,
-          "titel": "Krieg gegen die Ukraine: Drohne trifft Nationaloper in Kyjiw und tötet ein Orchestermitglied",
+          "titel": "Krieg gegen die Ukraine: Estlands Außenminister droht Russland mit Schließung der Ostsee",
           "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
           "quelle_id": "zeit_politik"
         }
@@ -414,93 +398,12 @@
       "name": "EU-Verteidigungsinitiative (SAFE / ReArm Europe) – deutsche Beteiligung",
       "ebene": "EU",
       "beschreibung": "EU-Programme zur gemeinsamen Verteidigungsfinanzierung/-beschaffung (SAFE-Verordnung, ReArm Europe / Readiness 2030) und die deutsche Beteiligung bzw. Positionierung dazu.",
-      "ampel": "gelb",
-      "begruendung": "Neuester relevanter Fund vom 2026-08-13 (Datum genähert, kein echtes Veröffentlichungsdatum verfügbar): keine klare Richtung erkennbar. Bezug erkannt an: Ursula von der Leyen",
-      "letzte_aenderung_datum": "2026-08-13",
-      "quelle_url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/laudatio-der-bundesministerin-der-verteidigung-ursula-von-der-leyen-18982",
-      "aenderung": "keine klare Richtung erkennbar",
-      "historie": [
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "laudatio der bundesministerin der verteidigung ursula von der leyen 18982",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/laudatio-der-bundesministerin-der-verteidigung-ursula-von-der-leyen-18982",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "ursula von der leyen empfaengt parlamentsmitglieder des staates israel 14674",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/ursula-von-der-leyen-empfaengt-parlamentsmitglieder-des-staates-israel-14674",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "ursula von der leyen empfaengt die verteidigungsminister aus der schweiz und oesterreich 14680",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/ursula-von-der-leyen-empfaengt-die-verteidigungsminister-aus-der-schweiz-und-oesterreich-14680",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "ursula von der leyen empfaengt den georgischen verteidigungsminister levan izoria 13974",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/ursula-von-der-leyen-empfaengt-den-georgischen-verteidigungsminister-levan-izoria-13974",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "ursula von der leyen verleiht zum dritten mal preis bundeswehr und gesellschaft  13978",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/ursula-von-der-leyen-verleiht-zum-dritten-mal-preis-bundeswehr-und-gesellschaft--13978",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "ursula von der leyen empfaengt franzoesische verteidigungsministerin 14484",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/ursula-von-der-leyen-empfaengt-franzoesische-verteidigungsministerin-14484",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "ursula von der leyen empfaengt ukrainischen verteidigungsminister 14486",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/ursula-von-der-leyen-empfaengt-ukrainischen-verteidigungsminister-14486",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "ursula von der leyen ueberreicht auszeichnung partner der reserve 2018  22666",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/ursula-von-der-leyen-ueberreicht-auszeichnung-partner-der-reserve-2018--22666",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "ursula von der leyen empfaengt den oesterreichischen verteidigungsminister mario kunasek 23872",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/ursula-von-der-leyen-empfaengt-den-oesterreichischen-verteidigungsminister-mario-kunasek-23872",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-08-13",
-          "datum_ist_naeherung": true,
-          "titel": "ursula von der leyen empfaengt den australischen premierminister und die australische verteidigungsministerin  23884",
-          "url": "https://www.bmvg.de/de/presse/alle-pressetermine-pressemitteilungen-bmvg/ursula-von-der-leyen-empfaengt-den-australischen-premierminister-und-die-australische-verteidigungsministerin--23884",
-          "quelle_id": "bmvg_presse",
-          "richtung": "unklar"
-        }
-      ],
+      "ampel": "neutral",
+      "begruendung": "Keine aktuellen Funde (letzte 120 Tage, ab 2025-01-01) zu dieser Zusage.",
+      "letzte_aenderung_datum": null,
+      "quelle_url": null,
+      "aenderung": "keine_neue_information",
+      "historie": [],
       "medienberichte": []
     },
     {
@@ -529,14 +432,6 @@
           "url": "https://www.nato.int/fr/news-and-events/articles/news/2026/11/19/allies-strengthen-medical-support-for-natos-collective-defence",
           "quelle_id": "nato_newsroom",
           "richtung": "unklar"
-        },
-        {
-          "datum": "2026-11-12",
-          "datum_ist_naeherung": false,
-          "titel": "Key Note von Staatssekretär Dr. Géza Andreas von Geyr beim „NATO Talk“ der Deutsch-Atlantischen Gesellschaft in Berlin",
-          "url": "https://www.auswaertiges-amt.de/de/newsroom/2810690-2810690",
-          "quelle_id": "auswaertiges_amt_presse",
-          "richtung": "schwaecht_ab"
         },
         {
           "datum": "2026-09-03",
@@ -581,9 +476,9 @@
         {
           "datum": "2026-12-03",
           "datum_ist_naeherung": false,
-          "titel": "Krieg gegen die Ukraine: Drohne trifft Nationaloper in Kyjiw und tötet ein Orchestermitglied",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "quelle_id": "zeit_politik"
+          "titel": "Krieg in der Ukraine: Deutschland liefert Ukraine weitere Flugabwehrraketen",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-flugabwehr-iris-li.3585810",
+          "quelle_id": "sueddeutsche_politik"
         }
       ]
     }
@@ -638,13 +533,6 @@
           "datum_ist_naeherung": false,
           "titel": "Why an ‘Article 5-Style Guarantee’ for Ukraine Makes Little Sense",
           "url": "https://www.rusi.org/explore-our-research/publications/commentary/why-article-5-style-guarantee-ukraine-makes-little-sense",
-          "quelle_id": "rusi_commentary"
-        },
-        {
-          "datum": "2026-11-06",
-          "datum_ist_naeherung": false,
-          "titel": "Why Rasputitsa Shapes Operational and Strategic Considerations in Ukraine",
-          "url": "https://www.rusi.org/explore-our-research/publications/commentary/why-rasputitsa-shapes-operational-and-strategic-considerations-ukraine",
           "quelle_id": "rusi_commentary"
         }
       ]
@@ -734,6 +622,13 @@
       "id": "sonstige_global",
       "name": "Sonstige / global",
       "eintraege": [
+        {
+          "datum": "2026-12-03",
+          "datum_ist_naeherung": false,
+          "titel": "Beyond Tinned Food: Britain’s Security Needs More than a Checklist",
+          "url": "https://www.rusi.org/explore-our-research/publications/commentary/beyond-tinned-food-britains-security-needs-more-checklist",
+          "quelle_id": "rusi_commentary"
+        },
         {
           "datum": "2026-12-02",
           "datum_ist_naeherung": false,
