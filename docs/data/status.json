@@ -1,5 +1,5 @@
 {
-  "generiert_am": "2026-12-04T06:36:25.133365+00:00",
+  "generiert_am": "2026-12-05T14:55:52.670148+00:00",
   "min_datum_filter": "2025-01-01",
   "lookback_tage": 120,
   "zusagen": [
@@ -269,20 +269,6 @@
       ],
       "medienberichte": [
         {
-          "datum": "2026-12-03",
-          "datum_ist_naeherung": false,
-          "titel": "Krieg in der Ukraine: Deutschland liefert Ukraine weitere Flugabwehrraketen",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-flugabwehr-iris-li.3585810",
-          "quelle_id": "sueddeutsche_politik"
-        },
-        {
-          "datum": "2026-12-02",
-          "datum_ist_naeherung": false,
-          "titel": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
-          "quelle_id": "tagesschau_ausland"
-        },
-        {
           "datum": "2026-12-01",
           "datum_ist_naeherung": false,
           "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
@@ -296,12 +282,20 @@
       "name": "Rüstungslieferungen an die Ukraine",
       "ebene": "Bund",
       "beschreibung": "Zusagen der Bundesregierung zu Waffen-/Munitionslieferungen an die Ukraine, Abgleich Ankündigung vs. tatsächliche Lieferung.",
-      "ampel": "gelb",
-      "begruendung": "Neuester relevanter Fund vom 2026-12-03: keine klare Richtung erkennbar. Bezug erkannt an: Waffenstillstand",
-      "letzte_aenderung_datum": "2026-12-03",
-      "quelle_url": "https://www.auswaertiges-amt.de/de/newsroom/2814078-2814078",
-      "aenderung": "keine klare Richtung erkennbar",
+      "ampel": "gruen",
+      "begruendung": "Neuester relevanter Fund vom 2026-12-05: verstärkt / bestätigt. Bezug erkannt an: ceasefire; bestätigende Formulierungen: committed",
+      "letzte_aenderung_datum": "2026-12-05",
+      "quelle_url": "https://www.auswaertiges-amt.de/de/newsroom/2814308-2814308",
+      "aenderung": "verstärkt / bestätigt",
       "historie": [
+        {
+          "datum": "2026-12-05",
+          "datum_ist_naeherung": false,
+          "titel": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
+          "url": "https://www.auswaertiges-amt.de/de/newsroom/2814308-2814308",
+          "quelle_id": "auswaertiges_amt_presse",
+          "richtung": "verstaerkt"
+        },
         {
           "datum": "2026-12-03",
           "datum_ist_naeherung": false,
@@ -351,14 +345,6 @@
           "richtung": "unklar"
         },
         {
-          "datum": "2026-11-13",
-          "datum_ist_naeherung": false,
-          "titel": "Bundesregierung stellt weitere Mittel für Ukraine-Winterhilfe bereit",
-          "url": "https://www.auswaertiges-amt.de/de/newsroom/ukraine-winterhilfe-2810644",
-          "quelle_id": "auswaertiges_amt_presse",
-          "richtung": "verstaerkt"
-        },
-        {
           "datum": "2026-09-29",
           "datum_ist_naeherung": false,
           "titel": "nato hosts international contact group on civilian harm mitigation and response",
@@ -385,11 +371,32 @@
       ],
       "medienberichte": [
         {
+          "datum": "2026-12-05",
+          "datum_ist_naeherung": false,
+          "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+          "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+          "quelle_id": "tagesschau_ausland"
+        },
+        {
+          "datum": "2026-12-05",
+          "datum_ist_naeherung": false,
+          "titel": "Straße von Hormus: US-Kampfflugzeug stürzt nahe Straße von Hormus ab, Pilot gerettet",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/f-16-absturz-usa-strasse-von-hormus-donald-trump-gxe",
+          "quelle_id": "zeit_politik"
+        },
+        {
           "datum": "2026-12-04",
           "datum_ist_naeherung": false,
-          "titel": "Krieg gegen die Ukraine: Estlands Außenminister droht Russland mit Schließung der Ostsee",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "quelle_id": "zeit_politik"
+          "titel": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
+          "quelle_id": "tagesschau_innenpolitik"
+        },
+        {
+          "datum": "2026-12-04",
+          "datum_ist_naeherung": false,
+          "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+          "quelle_id": "tagesschau_ausland"
         }
       ]
     },
@@ -474,11 +481,18 @@
       ],
       "medienberichte": [
         {
-          "datum": "2026-12-03",
+          "datum": "2026-12-04",
           "datum_ist_naeherung": false,
-          "titel": "Krieg in der Ukraine: Deutschland liefert Ukraine weitere Flugabwehrraketen",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-flugabwehr-iris-li.3585810",
-          "quelle_id": "sueddeutsche_politik"
+          "titel": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
+          "quelle_id": "tagesschau_innenpolitik"
+        },
+        {
+          "datum": "2026-12-04",
+          "datum_ist_naeherung": false,
+          "titel": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
+          "quelle_id": "tagesschau_innenpolitik"
         }
       ]
     }
