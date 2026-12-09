@@ -1,5 +1,5 @@
 {
-  "generiert_am": "2026-12-08T17:28:46.358045+00:00",
+  "generiert_am": "2026-12-09T19:43:41.088653+00:00",
   "min_datum_filter": "2025-01-01",
   "lookback_tage": 120,
   "zusagen": [
@@ -125,6 +125,22 @@
           "richtung": "unklar"
         },
         {
+          "datum": "2026-12-08",
+          "datum_ist_naeherung": false,
+          "titel": "nato secretary general previews brussels summit at symposium",
+          "url": "https://www.nato.int/en/news-and-events/articles/news/2018/07/11/nato-secretary-general-previews-brussels-summit-at-symposium",
+          "quelle_id": "nato_newsroom",
+          "richtung": "unklar"
+        },
+        {
+          "datum": "2026-12-08",
+          "datum_ist_naeherung": false,
+          "titel": "nato secretary general previews brussels summit at symposium",
+          "url": "https://www.nato.int/fr/news-and-events/articles/news/2018/07/11/nato-secretary-general-previews-brussels-summit-at-symposium",
+          "quelle_id": "nato_newsroom",
+          "richtung": "unklar"
+        },
+        {
           "datum": "2026-12-07",
           "datum_ist_naeherung": false,
           "titel": "nato summit set to begin in brussels",
@@ -177,22 +193,6 @@
           "datum_ist_naeherung": false,
           "titel": "nato secretary general previews meeting of allied foreign ministers",
           "url": "https://www.nato.int/fr/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers",
-          "quelle_id": "nato_newsroom",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-11-30",
-          "datum_ist_naeherung": false,
-          "titel": "nato secretary general says that climate change matters for nato",
-          "url": "https://www.nato.int/en/news-and-events/articles/news/2022/06/28/nato-secretary-general-says-that-climate-change-matters-for-nato",
-          "quelle_id": "nato_newsroom",
-          "richtung": "unklar"
-        },
-        {
-          "datum": "2026-11-30",
-          "datum_ist_naeherung": false,
-          "titel": "nato secretary general says that climate change matters for nato",
-          "url": "https://www.nato.int/fr/news-and-events/articles/news/2022/06/28/nato-secretary-general-says-that-climate-change-matters-for-nato",
           "quelle_id": "nato_newsroom",
           "richtung": "unklar"
         }
@@ -301,11 +301,11 @@
       ],
       "medienberichte": [
         {
-          "datum": "2026-12-01",
+          "datum": "2026-12-09",
           "datum_ist_naeherung": false,
-          "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
-          "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
-          "quelle_id": "tagesschau_ausland"
+          "titel": "Pistorius stellt neue Bundeswehr-Struktur vor",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html",
+          "quelle_id": "tagesschau_innenpolitik"
         }
       ]
     },
@@ -405,30 +405,9 @@
         {
           "datum": "2026-12-08",
           "datum_ist_naeherung": false,
-          "titel": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
-          "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
-          "quelle_id": "tagesschau_ausland"
-        },
-        {
-          "datum": "2026-12-08",
-          "datum_ist_naeherung": false,
           "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
           "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
           "quelle_id": "tagesschau_ausland"
-        },
-        {
-          "datum": "2026-12-08",
-          "datum_ist_naeherung": false,
-          "titel": "USA: Ocasio-Cortez kündigt Kandidatur für Schumers Senatssitz 2028 an",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-ocasio-cortez-chuck-schumer-senat-li.3588754",
-          "quelle_id": "sueddeutsche_politik"
-        },
-        {
-          "datum": "2026-12-08",
-          "datum_ist_naeherung": false,
-          "titel": "Waffenlieferungen: Sudan wird für die Emirate zur Bürde",
-          "url": "https://www.sueddeutsche.de/politik/sudan-vereinigte-arabische-emirate-rsf-lana-nusseibeh-un-generalsekretaerin-li.3592136",
-          "quelle_id": "sueddeutsche_politik"
         },
         {
           "datum": "2026-12-04",
@@ -599,15 +578,7 @@
           "richtung": "unklar"
         }
       ],
-      "medienberichte": [
-        {
-          "datum": "2026-12-04",
-          "datum_ist_naeherung": false,
-          "titel": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
-          "quelle_id": "tagesschau_innenpolitik"
-        }
-      ]
+      "medienberichte": []
     }
   ],
   "osint": [
@@ -620,6 +591,13 @@
       "id": "russland_ukraine",
       "name": "Russland / Ukraine",
       "eintraege": [
+        {
+          "datum": "2026-12-09",
+          "datum_ist_naeherung": false,
+          "titel": "Missiles or Medicines? The Health–Defence Security Trade-Off",
+          "url": "https://www.rusi.org/explore-our-research/publications/commentary/missiles-or-medicines-health-defence-security-trade",
+          "quelle_id": "rusi_commentary"
+        },
         {
           "datum": "2026-12-07",
           "datum_ist_naeherung": false,
@@ -673,13 +651,6 @@
           "datum_ist_naeherung": false,
           "titel": "Iraq Moves to Displace Iranian Crude in the Chinese Market",
           "url": "https://www.rusi.org/explore-our-research/publications/commentary/iraq-moves-displace-iranian-crude-chinese-market",
-          "quelle_id": "rusi_commentary"
-        },
-        {
-          "datum": "2026-11-12",
-          "datum_ist_naeherung": false,
-          "titel": "Israel's Arab Parties After the Election: Unprecedented Representation",
-          "url": "https://www.rusi.org/explore-our-research/publications/commentary/israels-arab-parties-after-election-unprecedented-representation",
           "quelle_id": "rusi_commentary"
         },
         {
@@ -742,6 +713,13 @@
       "id": "sonstige_global",
       "name": "Sonstige / global",
       "eintraege": [
+        {
+          "datum": "2026-12-09",
+          "datum_ist_naeherung": false,
+          "titel": "Can Government Keep Up with the Impact of Technology on Global Finance?",
+          "url": "https://www.rusi.org/explore-our-research/publications/commentary/can-government-keep-impact-technology-global-finance",
+          "quelle_id": "rusi_commentary"
+        },
         {
           "datum": "2026-12-07",
           "datum_ist_naeherung": false,
@@ -817,13 +795,6 @@
           "datum_ist_naeherung": false,
           "titel": "The Last Mile of Rearmament: Turning New Equipment into Fighting Power",
           "url": "https://www.rusi.org/explore-our-research/publications/commentary/last-mile-rearmament-turning-new-equipment-fighting-power",
-          "quelle_id": "rusi_commentary"
-        },
-        {
-          "datum": "2026-11-16",
-          "datum_ist_naeherung": false,
-          "titel": "CBRN Supply Chains: The Strategic Enablers Missing from Resilience",
-          "url": "https://www.rusi.org/explore-our-research/publications/commentary/cbrn-supply-chains-strategic-enablers-missing-resilience",
           "quelle_id": "rusi_commentary"
         },
         {
