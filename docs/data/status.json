@@ -1,5 +1,5 @@
 {
-  "generiert_am": "2026-12-10T21:39:36.609127+00:00",
+  "generiert_am": "2026-12-11T22:41:14.356507+00:00",
   "min_datum_filter": "2025-01-01",
   "lookback_tage": 120,
   "zusagen": [
@@ -191,13 +191,6 @@
       ],
       "medienberichte": [
         {
-          "datum": "2026-12-10",
-          "datum_ist_naeherung": false,
-          "titel": "Duterte-Prozess: „Ich trage immer noch diesen Schmerz im Herzen“",
-          "url": "https://www.sueddeutsche.de/politik/duterte-philippinen-den-haag-internationaler-strafgerichtshof-krieg-gegen-drogen-li.3592046",
-          "quelle_id": "sueddeutsche_politik"
-        },
-        {
           "datum": "2026-12-08",
           "datum_ist_naeherung": false,
           "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
@@ -300,13 +293,6 @@
       ],
       "medienberichte": [
         {
-          "datum": "2026-12-10",
-          "datum_ist_naeherung": false,
-          "titel": "Libanon: Die letzten Tage an Bord der Fregatte „Baden-Württemberg“",
-          "url": "https://www.sueddeutsche.de/projekte/artikel/politik/marine-libanon-un-mission-fregatte-israel-hisbollah-e755188/",
-          "quelle_id": "sueddeutsche_politik"
-        },
-        {
           "datum": "2026-12-09",
           "datum_ist_naeherung": false,
           "titel": "Pistorius stellt neue Bundeswehr-Struktur vor",
@@ -408,6 +394,13 @@
         }
       ],
       "medienberichte": [
+        {
+          "datum": "2026-12-11",
+          "datum_ist_naeherung": false,
+          "titel": "Krieg in der Ukraine: 25 Menschen durch Angriffe auf Busse in Saporischschja getötet",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/saporischschja-russland-angriff-nahverkehr-bus",
+          "quelle_id": "zeit_politik"
+        },
         {
           "datum": "2026-12-08",
           "datum_ist_naeherung": false,
@@ -516,29 +509,7 @@
           "richtung": "unklar"
         }
       ],
-      "medienberichte": [
-        {
-          "datum": "2026-12-10",
-          "datum_ist_naeherung": false,
-          "titel": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
-          "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
-          "quelle_id": "tagesschau_ausland"
-        },
-        {
-          "datum": "2026-12-10",
-          "datum_ist_naeherung": false,
-          "titel": "Ursula von der Leyen: EU-Kommissionspräsidentin von der Leyen will keine dritte Amtszeit",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/ursula-von-der-leyen-eu-kommission-dritte-amtszeit",
-          "quelle_id": "zeit_politik"
-        },
-        {
-          "datum": "2026-12-10",
-          "datum_ist_naeherung": false,
-          "titel": "Brüssel: Von der Leyen will 2029 als EU-Kommissionschefin aufhören",
-          "url": "https://www.sueddeutsche.de/politik/ursula-von-der-leyen-eu-kommission-bruessel-ende-amtszeit-li.3594453",
-          "quelle_id": "sueddeutsche_politik"
-        }
-      ]
+      "medienberichte": []
     },
     {
       "id": "buendnisfall_bekenntnis",
@@ -706,13 +677,6 @@
           "titel": "Taiwan’s Local Election is Bad News for Beijing",
           "url": "https://www.rusi.org/explore-our-research/publications/commentary/taiwans-local-election-bad-news-beijing",
           "quelle_id": "rusi_commentary"
-        },
-        {
-          "datum": "2026-11-19",
-          "datum_ist_naeherung": false,
-          "titel": "Can Japan's ‘007’ Act as a Tailwind for Its New Intelligence Agency?",
-          "url": "https://www.rusi.org/explore-our-research/publications/commentary/can-japans-007-act-tailwind-its-new-intelligence-agency",
-          "quelle_id": "rusi_commentary"
         }
       ]
     },
@@ -733,6 +697,13 @@
       "id": "sonstige_global",
       "name": "Sonstige / global",
       "eintraege": [
+        {
+          "datum": "2026-12-11",
+          "datum_ist_naeherung": false,
+          "titel": "The AI Cyber Security Hot Mess, and How to Read It",
+          "url": "https://www.rusi.org/explore-our-research/publications/commentary/ai-cyber-security-hot-mess-and-how-read-it",
+          "quelle_id": "rusi_commentary"
+        },
         {
           "datum": "2026-12-10",
           "datum_ist_naeherung": false,
